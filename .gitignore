@@ -1,0 +1,11 @@
+# React / Node
+react-app/node_modules
+react-app/dist
+react-app/.env
+
+# Keycloak data (runtime, not config)
+keycloak/data
+
+# OS
+.DS_Store
+Thumbs.db
